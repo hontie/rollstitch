@@ -58,7 +58,17 @@ def main(argv: Sequence[str] | None = None) -> int:
             f"sessions: {cal.height} | US/EU DST mismatch days: {mismatch} | "
             f"early closes: {early}"
         )
-        print(cal)
+        print(
+            f"{'trade_date':10s} {'open_utc':20s} {'rth_open':20s} "
+            f"{'mismatch':>8s} {'early':>5s}"
+        )
+        for row in cal.iter_rows(named=True):
+            print(
+                f"{row['trade_date']!s:10s} "
+                f"{row['session_open_utc'].strftime('%Y-%m-%d %H:%M UTC'):20s} "
+                f"{row['rth_open_utc'].strftime('%Y-%m-%d %H:%M UTC'):20s} "
+                f"{row['is_dst_mismatch']!s:>8s} {row['is_early_close']!s:>5s}"
+            )
         return 0
 
     df = _read_table(args.path)
