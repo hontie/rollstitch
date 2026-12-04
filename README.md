@@ -1,7 +1,7 @@
 # rollstitch
 
 [![CI](https://github.com/hontie/rollstitch/actions/workflows/ci.yml/badge.svg)](https://github.com/hontie/rollstitch/actions/workflows/ci.yml)
-[![PyPI](https://img.shields.io/pypi/v/rollstitch.svg?label=pypi)](https://pypi.org/project/rollstitch/)
+[![PyPI](https://img.shields.io/pypi/v/rollstitch.svg?style=flat)](https://pypi.org/project/rollstitch/)
 [![Coverage](https://img.shields.io/badge/coverage-100%25-brightgreen)](https://github.com/hontie/rollstitch/actions/workflows/ci.yml)
 [![Python](https://img.shields.io/badge/python-3.11%2B-blue)](https://pypi.org/project/rollstitch/)
 [![Typing](https://img.shields.io/badge/typing-mypy_strict-blue)](https://github.com/hontie/rollstitch/actions/workflows/ci.yml)
