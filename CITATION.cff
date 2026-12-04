@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use rollstitch in your research, please cite it."
+type: software
+title: rollstitch
+authors:
+  - alias: hontie
+version: 1.0.0
+date-released: "2026-12-03"
+license: MIT
+repository-code: "https://github.com/hontie/rollstitch"
+abstract: >-
+  DST-safe CME futures session calendars, strictly causal continuous contract
+  stitching (unadjusted, back-adjusted, ratio-adjusted), and quantitative
+  roll-distortion audits in Polars.
+keywords:
+  - quantitative-finance
+  - futures
+  - continuous-contracts
+  - roll-adjustment
+  - polars
+related-identifiers:
+  - type: url
+    value: "https://github.com/hontie/rollstitch/blob/main/docs/paper.md"
+    description: Accompanying paper
